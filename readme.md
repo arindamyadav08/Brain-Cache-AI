@@ -31,29 +31,29 @@ BrainCache asks:
 "What do I remember, and what do I want to know?"
 
 
-	The Memory Loop
+							The Memory Loop
 
-	Drop anything
+							Drop anything
 
- 	  ↓
+ 								↓
 
-	AI reads it
+							AI reads it
 
-  	 ↓
+  	 						    ↓
       
-	Index by meaning
+						  Index by meaning
 
-  	 ↓
+  							   ↓
       
-	Ask in plain words
+						Ask in plain words
 
-  	 ↓
+  	 						   ↓
       
-	Get the answer
+						Get the answer
 
- 	  ↓
-      
-	Keep adding
+						 	  ↓
+						      
+						 Keep adding
 
 
 ## The goal is to remove the need for manual organization.
